@@ -13,6 +13,6 @@ TDDL 是一个分布式数据库中间层的组件，用来解决单机器容量
 # Gradle
 compile group: 'com.alibaba', name: 'tddl', version: '5.1.7-SNAPSHOT'
 
-# TDDL编写进度
+# TDDL入门到精通编写进度
 ## 目前已经完成情况
 1. [概述](https://github.com/bmbl-24/bmbl-tddl/wiki/%E6%A6%82%E8%BF%B0)
